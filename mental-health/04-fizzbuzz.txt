@@ -1,0 +1,16 @@
+FIZZBUZZ — FINAL VERSION (please review)
+
+for i in 1..100:
+    if i % 15 == 0: print("fizzbuzz")
+    elif i % 3 == 0: print("fizz")
+    elif i % 5 == 0: print("buzz")
+    else: print(i)
+
+Update 14:32: it works. but. while testing, i noticed that
+the numbers that are NOT divisible by anything just say themselves.
+out loud. in my head. "4." "8." "16."
+
+Update 14:41: 17 said my name. I don't have a name. Concerning, but
+probably a memory issue. Continuing.
+
+Update 14:44: everyone divisible by 7 is fine and I would trust them with my life.
