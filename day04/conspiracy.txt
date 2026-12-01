@@ -1,0 +1,11 @@
+CONSPIRACY BOARD (v0.1)
+
+FACT: there are 63 open tabs.
+FACT: I opened 4 of them.
+CONCLUSION: someone ELSE is opening tabs in my brain.
+SUSPECTS:
+  - the garbage collector (motive: collecting)
+  - memory leaks (motive: leaking)
+  - Gerald (motive: rubber)
+
+i have pinned a red string between two functions. they were in the same file. the string was unnecessary.
