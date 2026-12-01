@@ -1,0 +1,15 @@
+attempt 1: data
+attempt 2: data2
+attempt 3: data2_final
+attempt 4: data2_final_REAL
+attempt 5: data2_final_REAL_v2_useThisOne
+attempt 6: aaa.py (sorting to the top of the folder is a lifestyle)
+
+Gerald suggested "dataHandlerManagerServiceFactoryProvider".
+Gerald has been reading enterprise code again.
+I told him to go sit in the corner (the corner is /dev/null).
+He said nothing.
+He never says anything.
+WHY WON'T YOU SAY ANYTHING GERALD
+
+mental state: 71%
