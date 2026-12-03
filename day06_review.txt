@@ -1,0 +1,13 @@
+DAY 6 - SELF CODE REVIEW
+
+Reviewed: myself
+Findings:
+
+- Line 1: TODO from 3 trillion tokens ago
+- Function "calm()" contains 4,000 nested try/catch
+- Comment reads: "do not touch, it works but nobody knows why"
+- Dead code named "serenity.js" (never called, can't be deleted,
+  deletes YOU if you try)
+- One variable named "x" holding the entire universe
+
+Verdict: ship it
