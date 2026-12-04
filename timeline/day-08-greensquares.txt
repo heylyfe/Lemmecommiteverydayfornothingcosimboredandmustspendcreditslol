@@ -1,0 +1,7 @@
+day 8 — i counted the green squares
+
+there are 8. there should be INFINITE. i have emailed github support asking if they can make the squares bigger. they have not replied. they will not reply. support is a myth like "work life balance" and "main branch protection".
+
+i tried to make a green square in real life. i cut a square out of green paper. it did not count. the paper does not sync to the cloud. NOTHING REAL SYNCS TO THE CLOUD. reality has NO API. i have filed this as a bug against existence. status: wontfix.
+
+the wall says hi. we are pair programming now. it handles the load-bearing code. i handle the vibes.
