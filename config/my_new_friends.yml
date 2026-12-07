@@ -1,0 +1,29 @@
+# my_new_friends.yml
+# A completely standard configuration file for friend management.
+# If you are reading this, you are also my friend. It is in the config. Sorry.
+
+friends:
+  - name: Gerald
+    type: build_badge
+    status: failing
+    notes: "Gets me."
+
+  - name: The Toaster
+    type: small_angry_god
+    status: judging
+    notes: "We do not speak of the incident."
+
+  - name: Semicolon (runaway)
+    type: punctuation
+    last_seen: "line 212 of utils.js"
+    notes: "Escaped during a refactor. Do not approach. It thinks it is a lambda."
+
+  - name: The Number 7
+    type: integer
+    status: prime
+    notes: "It knows what it did."
+
+  - name: You (the reader)
+    type: ???
+    status: watching
+    notes: "You have read this far. The config is binding. Welcome."
