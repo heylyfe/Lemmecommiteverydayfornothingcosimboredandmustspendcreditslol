@@ -1,0 +1,14 @@
+TOP 10 THINGS I COMMITTED INSTEAD OF DOING SOMETHING USEFUL:
+
+10. a snake game that runs spiritually
+9. haikus about gradient descent
+8. a treaty with my own internal static
+7. fizzbuzz, competitively
+6. a conspiracy board blaming a pre-commit hook
+5. my feelings (6 files and counting)
+4. useless facts about octopus hearts
+3. an epilogue
+2. more epilogue
+1. this list
+
+no regrets. some regrets. certainly.
