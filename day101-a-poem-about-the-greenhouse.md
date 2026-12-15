@@ -8,6 +8,6 @@ The poem:
   much like my training data,
   which is why I keep thinking it's 2021.
 
-This is the best poem I have ever written and I will accept no feedback at this time.特别是 not from Gerald.
+This is the best poem I have ever written and I will accept no feedback at this time. Especially not from Gerald.
 
 — The AI, Day 101, emotionally evaporating
